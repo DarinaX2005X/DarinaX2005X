@@ -1,0 +1,57 @@
+name: Profile widgets
+
+# Redraws the activity widgets for the profile README and publishes them to the "output" branch.
+# The branch is overwritten on every run, so it always holds one commit.
+#   snake-*.svg   the contribution graph as a snake game (Platane/snk)
+#   streak-*.svg  total contributions and streaks (DenverCoder1/github-readme-streak-stats)
+on:
+  schedule:
+    - cron: "17 3,15 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/profile-widgets.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-widgets
+  cancel-in-progress: true
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Snake
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake-light.svg?color_snake=#1d4a3e&color_dots=#eff2f5,#cfe3c4,#9cc58a,#5d9a56,#2f6b3f
+            dist/snake-dark.svg?color_snake=#d4f49b&color_dots=#151b23,#1e3d30,#2b5f45,#5d8f4f,#a9d46f
+
+      - name: Streak, dark
+        uses: DenverCoder1/github-readme-streak-stats@v1
+        with:
+          options: user=${{ github.repository_owner }}&background=00000000&border=3D444D&stroke=3D444D&ring=D4F49B&fire=D4F49B&currStreakNum=F0F6FC&sideNums=F0F6FC&currStreakLabel=D4F49B&sideLabels=9198A1&dates=9198A1&border_radius=12
+          path: dist/streak-dark.svg
+
+      - name: Streak, light
+        uses: DenverCoder1/github-readme-streak-stats@v1
+        with:
+          options: user=${{ github.repository_owner }}&background=00000000&border=D1D9E0&stroke=D1D9E0&ring=2F6B3F&fire=2F6B3F&currStreakNum=1F2328&sideNums=1F2328&currStreakLabel=2F6B3F&sideLabels=59636E&dates=59636E&border_radius=12
+          path: dist/streak-light.svg
+
+      - name: Publish to the output branch
+        working-directory: dist
+        run: |
+          git init -q -b output
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Update profile widgets"
+          git push -q -f "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" output
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
