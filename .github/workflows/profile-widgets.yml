@@ -32,7 +32,7 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/snake.svg?color_snake=#edf5e8&color_dots=#1a3f35,#2b5f45,#4d8a5a,#8fb556,#d4f49b
+            dist/snake.svg?color_snake=#edf5e8&color_dots=#2f5a4b,#3f7d58,#6aa65c,#a4d16a,#d4f49b
 
       - name: Put the snake on a dark plate
         run: |
