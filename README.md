@@ -5,14 +5,12 @@
   </picture>
 </p>
 
-<p align="center">I graduated from Astana IT University in Software Engineering and work as a backend developer. I regularly take part in hackathons, and here are my two recent wins:</p>
+<p align="center">I graduated from Astana IT University in Software Engineering and work as a backend developer. I build products from idea to launch: I design the data, write the server and the interface and put the result online. For the web I use React, TypeScript, Node.js and Next.js, for backends and AI agents I use Python, FastAPI and LangGraph, and I also work well with modern AI tools for development, such as Claude Code and Codex. I regularly take part in hackathons, and here are my two recent wins.</p>
 
 <p align="center">
-  <b>Decentrathon 6.0</b>, winner of the AI Engineering by Soup track<br>
-  <b>Claude Code Build Day Astana</b>, 1st place in the Delight track
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/win-decentrathon-dark.svg"><img alt="Decentrathon 6.0, winner of the AI Engineering by Soup track" src="assets/win-decentrathon-light.svg"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/win-build-day-dark.svg"><img alt="Claude Code Build Day Astana, 1st place in the Delight track" src="assets/win-build-day-light.svg"></picture>
 </p>
-
-<p align="center">I build products from idea to launch: I design the data, write the server and the interface and put the result online. For the web I use React, TypeScript, Node.js and Next.js, and for backends and AI agents I use Python, FastAPI and LangGraph. I also work well with modern AI tools for development, such as Claude Code and Codex.</p>
 
 <p align="center">
   <a href="https://darina-berentayeva.vercel.app/en"><img alt="Portfolio" src="assets/chip-portfolio.svg" height="40"></a>
