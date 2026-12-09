@@ -143,9 +143,9 @@
 <h3 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-activity-dark.svg"><img alt="Activity" src="assets/h-activity-light.svg" height="56"></picture></h3>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://github.com/DarinaX2005X/DarinaX2005X/raw/output/streak-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://github.com/DarinaX2005X/DarinaX2005X/raw/output/streak-light.svg"><img alt="Total contributions, current streak and longest streak" src="https://github.com/DarinaX2005X/DarinaX2005X/raw/output/streak-light.svg"></picture>
+  <img alt="Total contributions, current streak and longest streak" src="https://raw.githubusercontent.com/DarinaX2005X/DarinaX2005X/output/streak.svg">
 </p>
 
 <p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://github.com/DarinaX2005X/DarinaX2005X/raw/output/snake-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://github.com/DarinaX2005X/DarinaX2005X/raw/output/snake-light.svg"><img alt="A snake eating the contribution graph of the last year" src="https://github.com/DarinaX2005X/DarinaX2005X/raw/output/snake-light.svg" width="100%"></picture>
+  <img alt="A snake eating the contribution graph of the last year" src="https://raw.githubusercontent.com/DarinaX2005X/DarinaX2005X/output/snake.svg" width="100%">
 </p>
