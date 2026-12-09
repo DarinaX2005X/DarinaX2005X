@@ -5,7 +5,7 @@
   </picture>
 </p>
 
-<p align="center">I graduated from Astana IT University in Software Engineering and work as a backend developer. On my own projects I design the data, write the server and the interface and put the product online. For the web I use React, TypeScript, Node.js and Next.js, for backends and AI agents I use Python, FastAPI and LangGraph, and I also work well with modern AI tools for development, such as Claude Code and Codex. I regularly take part in hackathons, and here are my two recent wins.</p>
+<p align="center">I graduated from Astana IT University in Software Engineering and work as a backend developer. I work well in a team, and on my own I can take a product from an idea to a working release. For the web I use React, TypeScript, Node.js and Next.js, for backends and AI agents I use Python, FastAPI and LangGraph, and I also work well with modern AI tools for development, such as Claude Code and Codex. I regularly take part in hackathons, and here are my two recent wins.</p>
 
 <p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/win-decentrathon-dark.svg"><img alt="Decentrathon 6.0, winner of the AI Engineering by Soup track" src="assets/win-decentrathon-light.svg"></picture>
