@@ -98,33 +98,33 @@
 <table>
 <tr>
 <td><b>DataAvengers</b></td>
-<td><b>A model scores support chats and calls against a checklist and backs every answer with a quote.</b> A team project built in 24 hours, where I made the interface and the backend.</td>
-<td><a href="https://data-freedom.vercel.app"><img alt="Live" src="assets/link-live.svg" height="36"></a><br><a href="https://github.com/zzhassyn/data-freedom"><img alt="Code" src="assets/link-code.svg" height="36"></a></td>
+<td><b>A model scores support chats and calls against a checklist and backs every answer with a quote.</b> A team project built in 24 hours, where I made the interface and the backend.<br>
+<a href="https://data-freedom.vercel.app"><img alt="Live" src="assets/link-live.svg" height="36"></a> <a href="https://github.com/zzhassyn/data-freedom"><img alt="Code" src="assets/link-code.svg" height="36"></a></td>
 </tr>
 <tr>
 <td><b>Soup site redesign</b></td>
-<td><b>A company site built from one JSON file.</b> Another company's data gives that company its own site in the same style. An internship test task for Soup, not the company's official site.</td>
-<td><a href="https://soup-frontend-eta.vercel.app"><img alt="Live" src="assets/link-live.svg" height="36"></a><br><a href="https://github.com/DarinaX2005X/soup-frontend"><img alt="Code" src="assets/link-code.svg" height="36"></a></td>
+<td><b>A company site built from one JSON file.</b> Another company's data gives that company its own site in the same style. An internship test task for Soup, not the company's official site.<br>
+<a href="https://soup-frontend-eta.vercel.app"><img alt="Live" src="assets/link-live.svg" height="36"></a> <a href="https://github.com/DarinaX2005X/soup-frontend"><img alt="Code" src="assets/link-code.svg" height="36"></a></td>
 </tr>
 <tr>
 <td><b>Kept</b></td>
-<td><b>Checks whether a new skincare product is working.</b> It photographs your face the same way at every check-in and gives a verdict from YouCam skin measurements.</td>
-<td><a href="https://kept-skin.vercel.app"><img alt="Live" src="assets/link-live.svg" height="36"></a><br><a href="https://github.com/DarinaX2005X/KEPT-youcam-hackathon"><img alt="Code" src="assets/link-code.svg" height="36"></a></td>
+<td><b>Checks whether a new skincare product is working.</b> It photographs your face the same way at every check-in and gives a verdict from YouCam skin measurements.<br>
+<a href="https://kept-skin.vercel.app"><img alt="Live" src="assets/link-live.svg" height="36"></a> <a href="https://github.com/DarinaX2005X/KEPT-youcam-hackathon"><img alt="Code" src="assets/link-code.svg" height="36"></a></td>
 </tr>
 <tr>
 <td><b>Sunfall</b></td>
-<td><b>A lens for Snap Specs glasses that shows where the sun will fall in your room.</b> You pick any hour of any day of the year, and the light from the window moves across the real room.</td>
-<td><a href="https://github.com/DarinaX2005X/learn-ar-with-specs-project"><img alt="Code" src="assets/link-code.svg" height="36"></a></td>
+<td><b>A lens for Snap Specs glasses that shows where the sun will fall in your room.</b> You pick any hour of any day of the year, and the light from the window moves across the real room.<br>
+<a href="https://github.com/DarinaX2005X/learn-ar-with-specs-project"><img alt="Code" src="assets/link-code.svg" height="36"></a></td>
 </tr>
 <tr>
 <td><b>Homing</b></td>
-<td><b>Suggests which neighbourhoods of a new city to look at.</b> It starts from the artists, films and brands you love and explains the choice with Qloo data.</td>
-<td><a href="https://github.com/DarinaX2005X/qloo-hackathon"><img alt="Code" src="assets/link-code.svg" height="36"></a></td>
+<td><b>Suggests which neighbourhoods of a new city to look at.</b> It starts from the artists, films and brands you love and explains the choice with Qloo data.<br>
+<a href="https://github.com/DarinaX2005X/qloo-hackathon"><img alt="Code" src="assets/link-code.svg" height="36"></a></td>
 </tr>
 <tr>
 <td><b>Unfurl</b></td>
-<td><b>Turns a learning goal into a full course.</b> An AI agent discusses the goal with you, finds sources and drafts a programme, then builds lessons with explanations and activities.</td>
-<td><a href="https://github.com/DarinaX2005X/unfurl-hackathon-ai"><img alt="Code" src="assets/link-code.svg" height="36"></a></td>
+<td><b>Turns a learning goal into a full course.</b> An AI agent discusses the goal with you, finds sources and drafts a programme, then builds lessons with explanations and activities.<br>
+<a href="https://github.com/DarinaX2005X/unfurl-hackathon-ai"><img alt="Code" src="assets/link-code.svg" height="36"></a></td>
 </tr>
 </table>
 
