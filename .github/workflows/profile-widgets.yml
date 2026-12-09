@@ -13,8 +13,9 @@ on:
     paths:
       - ".github/workflows/profile-widgets.yml"
 
+# By default the token can only read. Only the publish job, which runs no third-party code, can write.
 permissions:
-  contents: write
+  contents: read
 
 concurrency:
   group: profile-widgets
@@ -25,7 +26,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Snake
-        uses: Platane/snk/svg-only@v3
+        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
@@ -33,25 +34,47 @@ jobs:
             dist/snake-dark.svg?color_snake=#d4f49b&color_dots=#151b23,#1e3d30,#2b5f45,#5d8f4f,#a9d46f
 
       - name: Streak, dark
-        uses: DenverCoder1/github-readme-streak-stats@v1
+        uses: DenverCoder1/github-readme-streak-stats@125aaaf200620410446ebfa51897fca3607e04fd # v1
         with:
           options: user=${{ github.repository_owner }}&background=00000000&border=3D444D&stroke=3D444D&ring=D4F49B&fire=D4F49B&currStreakNum=F0F6FC&sideNums=F0F6FC&currStreakLabel=D4F49B&sideLabels=9198A1&dates=9198A1&border_radius=12
           path: dist/streak-dark.svg
 
       - name: Streak, light
-        uses: DenverCoder1/github-readme-streak-stats@v1
+        uses: DenverCoder1/github-readme-streak-stats@125aaaf200620410446ebfa51897fca3607e04fd # v1
         with:
           options: user=${{ github.repository_owner }}&background=00000000&border=D1D9E0&stroke=D1D9E0&ring=2F6B3F&fire=2F6B3F&currStreakNum=1F2328&sideNums=1F2328&currStreakLabel=2F6B3F&sideLabels=59636E&dates=59636E&border_radius=12
           path: dist/streak-light.svg
 
+      - name: Keep the drawings for the publish job
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: widgets
+          path: dist/*.svg
+          if-no-files-found: error
+          retention-days: 1
+
+  publish:
+    needs: draw
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Get the drawings
+        uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
+        with:
+          name: widgets
+          path: dist
+
       - name: Publish to the output branch
         working-directory: dist
         run: |
+          rm -rf .git
           git init -q -b output
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config http.https://github.com/.extraheader "AUTHORIZATION: basic $(printf 'x-access-token:%s' "$GITHUB_TOKEN" | base64 -w0)"
           git add -A
           git commit -q -m "Update profile widgets"
-          git push -q -f "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" output
+          git push -q -f "https://github.com/${GITHUB_REPOSITORY}.git" output
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
