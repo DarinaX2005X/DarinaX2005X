@@ -3,6 +3,10 @@
 </p>
 
 <p align="center">
+  I graduated from Astana IT University in Software Engineering and work as a backend developer. I can take a product from an idea to a working release, I approach my tasks responsibly and work well in a team. I regularly take part in hackathons, and here are my two recent wins.
+</p>
+
+<p align="center">
   <a href="https://darina-berentayeva.vercel.app/en/projects/soup-kernel-challenge"><img alt="Decentrathon 6.0. Winner of AI Engineering by Soup." src="assets/db01/win-decentrathon.svg" width="396"></a>
   <a href="https://darina-berentayeva.vercel.app/en/projects/claude-code-build-day"><img alt="Claude Code Build Day Astana. First place in the Delight track." src="assets/db01/win-build-day.svg" width="396"></a>
 </p>
@@ -14,60 +18,34 @@
   <a href="https://t.me/darina08"><img alt="Telegram" src="assets/db01/key-telegram.svg" width="140"></a>
 </p>
 
-<p align="center">
-  I build web apps and AI assistants in Astana. At Tamur I work on a Java backend. A colleague and I also turned a PDF parser into a real estate assistant with a Python backend and a Kotlin interface.
-</p>
-
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/db01/title-projects-night.svg"><img alt="Projects" src="assets/db01/title-projects.svg" width="354"></picture></p>
 
-<p align="center">
-  <a href="https://darina-berentayeva.vercel.app/en/projects/claude-code-build-day"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/db01/project-build-day-night.svg"><img alt="Claude Code Build Day. Three products in five hours. Thaw turns a chart from a research paper into a simulation you can change and check." src="assets/db01/project-build-day.svg" width="396"></picture></a>
-  <a href="https://darina-berentayeva.vercel.app/en/projects/soup-kernel-challenge"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/db01/project-kernel-night.svg"><img alt="Soup Kernel Challenge. 1.66× faster training. I wrote Triton kernels that cut peak GPU memory by 94.5% while preserving model quality." src="assets/db01/project-kernel.svg" width="396"></picture></a>
-</p>
-
-<p align="center">
-  <a href="https://darina-berentayeva.vercel.app/en/projects/glowblown"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/db01/project-glowblown-night.svg"><img alt="Glowblown. A glassblowing game inside a Reddit post. Shape molten glass with one finger. Each day brings a new order to finish before it cools." src="assets/db01/project-glowblown.svg" width="396"></picture></a>
-  <a href="https://darina-berentayeva.vercel.app/en/projects/sunfall"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/db01/project-sunfall-night.svg"><img alt="Sunfall. Sunlight in your room, at any hour. Move the sun by hand and see where light falls through the window with a lens for Snap Specs." src="assets/db01/project-sunfall.svg" width="396"></picture></a>
-</p>
-
-<p align="center">
-  <a href="https://darina-berentayeva.vercel.app/en/projects/citybalance"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/db01/project-citybalance-night.svg"><img alt="CityBalance. Fund five city projects and compare changes by district. 93/100 at HackAlem." src="assets/db01/project-citybalance.svg" width="396"></picture></a>
-  <a href="https://darina-berentayeva.vercel.app/en/projects/hackalem-review"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/db01/project-hackalem-review-night.svg"><img alt="HackAlem Review. All 1,053 hackathon entries in one catalogue. Each review explains its AI score." src="assets/db01/project-hackalem-review.svg" width="396"></picture></a>
-</p>
-
-<p align="center">
-  <a href="https://darina-berentayeva.vercel.app/en/projects/irreplaceable"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/db01/project-irreplaceable-night.svg"><img alt="Irreplaceable. A coach that turns tasks from your work week into practice. Next.js, Redis and Stripe." src="assets/db01/project-irreplaceable.svg" width="396"></picture></a>
-  <a href="https://darina-berentayeva.vercel.app/en/projects/dataavengers"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/db01/project-dataavengers-night.svg"><img alt="DataAvengers. AI scores support calls and chats. Each score comes with a quote from the conversation." src="assets/db01/project-dataavengers.svg" width="396"></picture></a>
-</p>
-
-<p align="center">
-  <a href="https://darina-berentayeva.vercel.app/en/projects/homing"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/db01/project-homing-night.svg"><img alt="Homing. Discover neighbourhoods in a new city through the artists, films and places you love." src="assets/db01/project-homing.svg" width="396"></picture></a>
-  <a href="https://darina-berentayeva.vercel.app/en/projects/kept"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/db01/project-kept-night.svg"><img alt="Kept. Compare photos taken under matching conditions to track changes in your skin." src="assets/db01/project-kept.svg" width="396"></picture></a>
-</p>
-
-<p align="center">
-  <a href="https://darina-berentayeva.vercel.app/en/projects/soup-site"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/db01/project-soup-site-night.svg"><img alt="Soup site template. One JSON file supplies every page of the site. A TypeScript internship assignment." src="assets/db01/project-soup-site.svg" width="396"></picture></a>
-  <a href="https://darina-berentayeva.vercel.app/en/projects/unfurl"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/db01/project-unfurl-night.svg"><img alt="Unfurl. Turn a learning goal into a course with sources, lessons and practice exercises." src="assets/db01/project-unfurl.svg" width="396"></picture></a>
-</p>
-
-<details>
-<summary><strong>Source code, notebooks and live demos</strong></summary>
-
-<table>
-<tr><td><strong>Claude Code Build Day</strong></td><td><a href="https://github.com/DarinaX2005X/claude-code-build-day"><img alt="Claude Code Build Day code on GitHub" src="assets/db01/key-code.svg" width="91"></a></td></tr>
-<tr><td><strong>Soup Kernel Challenge</strong></td><td><a href="https://www.kaggle.com/code/darinax/solovibe-soup-kernel-challenge"><img alt="Soup Kernel Challenge on Kaggle" src="assets/db01/key-kaggle.svg" width="102"></a></td></tr>
-<tr><td><strong>Glowblown</strong></td><td><a href="https://github.com/DarinaX2005X/glowblown"><img alt="Glowblown code on GitHub" src="assets/db01/key-code.svg" width="91"></a> <a href="https://www.reddit.com/r/glowblown_dev"><img alt="Try Glowblown" src="assets/db01/key-play.svg" width="84"></a></td></tr>
-<tr><td><strong>Sunfall</strong></td><td><a href="https://github.com/DarinaX2005X/learn-ar-with-specs-project"><img alt="Sunfall code on GitHub" src="assets/db01/key-code.svg" width="91"></a></td></tr>
-<tr><td><strong>CityBalance</strong></td><td><a href="https://github.com/DarinaX2005X/hackalem-solovibe"><img alt="CityBalance code on GitHub" src="assets/db01/key-code.svg" width="91"></a></td></tr>
-<tr><td><strong>HackAlem Review</strong></td><td><a href="https://github.com/DarinaX2005X/hackalem-review"><img alt="HackAlem Review code on GitHub" src="assets/db01/key-code.svg" width="91"></a> <a href="https://darinax2005x.github.io/hackalem-review/"><img alt="Try HackAlem Review" src="assets/db01/key-demo.svg" width="93"></a></td></tr>
-<tr><td><strong>Irreplaceable</strong></td><td><a href="https://github.com/DarinaX2005X/business-cup-2.0"><img alt="Irreplaceable code on GitHub" src="assets/db01/key-code.svg" width="91"></a> <a href="https://irreplaceable-gamma.vercel.app"><img alt="Try Irreplaceable" src="assets/db01/key-demo.svg" width="93"></a></td></tr>
-<tr><td><strong>DataAvengers</strong></td><td><a href="https://github.com/zzhassyn/data-freedom"><img alt="DataAvengers code on GitHub" src="assets/db01/key-code.svg" width="91"></a> <a href="https://data-freedom.vercel.app"><img alt="Try DataAvengers" src="assets/db01/key-demo.svg" width="93"></a></td></tr>
-<tr><td><strong>Homing</strong></td><td><a href="https://github.com/DarinaX2005X/qloo-hackathon"><img alt="Homing code on GitHub" src="assets/db01/key-code.svg" width="91"></a></td></tr>
-<tr><td><strong>Kept</strong></td><td><a href="https://github.com/DarinaX2005X/KEPT-youcam-hackathon"><img alt="Kept code on GitHub" src="assets/db01/key-code.svg" width="91"></a> <a href="https://kept-skin.vercel.app"><img alt="Try Kept" src="assets/db01/key-demo.svg" width="93"></a></td></tr>
-<tr><td><strong>Soup site template</strong></td><td><a href="https://github.com/DarinaX2005X/soup-frontend"><img alt="Soup site template code on GitHub" src="assets/db01/key-code.svg" width="91"></a> <a href="https://soup-frontend-eta.vercel.app"><img alt="Try Soup site template" src="assets/db01/key-demo.svg" width="93"></a></td></tr>
-<tr><td><strong>Unfurl</strong></td><td><a href="https://github.com/DarinaX2005X/unfurl-hackathon-ai"><img alt="Unfurl code on GitHub" src="assets/db01/key-code.svg" width="91"></a></td></tr>
+<table width="100%">
+<tr>
+<td align="center" valign="top" width="50%"><a href="https://darina-berentayeva.vercel.app/en/projects/claude-code-build-day"><picture><source media="(max-width: 555px)" srcset="assets/db01/small-build-day.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/db01/project-build-day-night.svg"><img alt="Claude Code Build Day. Three products in five hours. Thaw turns a chart from a research paper into a simulation you can change and check." src="assets/db01/project-build-day.svg" width="100%"></picture></a><br><a href="https://github.com/DarinaX2005X/claude-code-build-day"><img alt="Claude Code Build Day code on GitHub" src="assets/db01/key-code.svg" width="91"></a></td>
+<td align="center" valign="top" width="50%"><a href="https://darina-berentayeva.vercel.app/en/projects/soup-kernel-challenge"><picture><source media="(max-width: 555px)" srcset="assets/db01/small-kernel.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/db01/project-kernel-night.svg"><img alt="Soup Kernel Challenge. 1.66× faster training. I wrote Triton kernels that cut peak GPU memory by 94.5% while preserving model quality." src="assets/db01/project-kernel.svg" width="100%"></picture></a><br><a href="https://www.kaggle.com/code/darinax/solovibe-soup-kernel-challenge"><img alt="Soup Kernel Challenge on Kaggle" src="assets/db01/key-kaggle.svg" width="102"></a></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="50%"><a href="https://darina-berentayeva.vercel.app/en/projects/glowblown"><picture><source media="(max-width: 555px)" srcset="assets/db01/small-glowblown.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/db01/project-glowblown-night.svg"><img alt="Glowblown. A glassblowing game inside a Reddit post. Shape molten glass with one finger. Each day brings a new order to finish before it cools." src="assets/db01/project-glowblown.svg" width="100%"></picture></a><br><a href="https://github.com/DarinaX2005X/glowblown"><img alt="Glowblown code on GitHub" src="assets/db01/key-code.svg" width="91"></a> <a href="https://www.reddit.com/r/glowblown_dev"><img alt="Try Glowblown" src="assets/db01/key-play.svg" width="84"></a></td>
+<td align="center" valign="top" width="50%"><a href="https://darina-berentayeva.vercel.app/en/projects/sunfall"><picture><source media="(max-width: 555px)" srcset="assets/db01/small-sunfall.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/db01/project-sunfall-night.svg"><img alt="Sunfall. Sunlight in your room, at any hour. Move the sun by hand and see where light falls through the window with a lens for Snap Specs." src="assets/db01/project-sunfall.svg" width="100%"></picture></a><br><a href="https://github.com/DarinaX2005X/learn-ar-with-specs-project"><img alt="Sunfall code on GitHub" src="assets/db01/key-code.svg" width="91"></a></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="50%"><a href="https://darina-berentayeva.vercel.app/en/projects/citybalance"><picture><source media="(max-width: 555px)" srcset="assets/db01/small-citybalance.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/db01/project-citybalance-night.svg"><img alt="CityBalance. Fund five city projects and compare changes by district. 93/100 at HackAlem." src="assets/db01/project-citybalance.svg" width="100%"></picture></a><br><a href="https://github.com/DarinaX2005X/hackalem-solovibe"><img alt="CityBalance code on GitHub" src="assets/db01/key-code.svg" width="91"></a></td>
+<td align="center" valign="top" width="50%"><a href="https://darina-berentayeva.vercel.app/en/projects/hackalem-review"><picture><source media="(max-width: 555px)" srcset="assets/db01/small-hackalem-review.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/db01/project-hackalem-review-night.svg"><img alt="HackAlem Review. All 1,053 hackathon entries in one catalogue. Each review explains its AI score." src="assets/db01/project-hackalem-review.svg" width="100%"></picture></a><br><a href="https://github.com/DarinaX2005X/hackalem-review"><img alt="HackAlem Review code on GitHub" src="assets/db01/key-code.svg" width="91"></a> <a href="https://darinax2005x.github.io/hackalem-review/"><img alt="Try HackAlem Review" src="assets/db01/key-demo.svg" width="93"></a></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="50%"><a href="https://darina-berentayeva.vercel.app/en/projects/irreplaceable"><picture><source media="(max-width: 555px)" srcset="assets/db01/small-irreplaceable.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/db01/project-irreplaceable-night.svg"><img alt="Irreplaceable. A coach that turns tasks from your work week into practice. Next.js, Redis and Stripe." src="assets/db01/project-irreplaceable.svg" width="100%"></picture></a><br><a href="https://github.com/DarinaX2005X/business-cup-2.0"><img alt="Irreplaceable code on GitHub" src="assets/db01/key-code.svg" width="91"></a> <a href="https://irreplaceable-gamma.vercel.app"><img alt="Try Irreplaceable" src="assets/db01/key-demo.svg" width="93"></a></td>
+<td align="center" valign="top" width="50%"><a href="https://darina-berentayeva.vercel.app/en/projects/dataavengers"><picture><source media="(max-width: 555px)" srcset="assets/db01/small-dataavengers.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/db01/project-dataavengers-night.svg"><img alt="DataAvengers. AI scores support calls and chats. Each score comes with a quote from the conversation." src="assets/db01/project-dataavengers.svg" width="100%"></picture></a><br><a href="https://github.com/zzhassyn/data-freedom"><img alt="DataAvengers code on GitHub" src="assets/db01/key-code.svg" width="91"></a> <a href="https://data-freedom.vercel.app"><img alt="Try DataAvengers" src="assets/db01/key-demo.svg" width="93"></a></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="50%"><a href="https://darina-berentayeva.vercel.app/en/projects/homing"><picture><source media="(max-width: 555px)" srcset="assets/db01/small-homing.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/db01/project-homing-night.svg"><img alt="Homing. Discover neighbourhoods in a new city through the artists, films and places you love." src="assets/db01/project-homing.svg" width="100%"></picture></a><br><a href="https://github.com/DarinaX2005X/qloo-hackathon"><img alt="Homing code on GitHub" src="assets/db01/key-code.svg" width="91"></a></td>
+<td align="center" valign="top" width="50%"><a href="https://darina-berentayeva.vercel.app/en/projects/kept"><picture><source media="(max-width: 555px)" srcset="assets/db01/small-kept.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/db01/project-kept-night.svg"><img alt="Kept. Compare photos taken under matching conditions to track changes in your skin." src="assets/db01/project-kept.svg" width="100%"></picture></a><br><a href="https://github.com/DarinaX2005X/KEPT-youcam-hackathon"><img alt="Kept code on GitHub" src="assets/db01/key-code.svg" width="91"></a> <a href="https://kept-skin.vercel.app"><img alt="Try Kept" src="assets/db01/key-demo.svg" width="93"></a></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="50%"><a href="https://darina-berentayeva.vercel.app/en/projects/soup-site"><picture><source media="(max-width: 555px)" srcset="assets/db01/small-soup-site.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/db01/project-soup-site-night.svg"><img alt="Soup site template. One JSON file supplies every page of the site. A TypeScript internship assignment." src="assets/db01/project-soup-site.svg" width="100%"></picture></a><br><a href="https://github.com/DarinaX2005X/soup-frontend"><img alt="Soup site template code on GitHub" src="assets/db01/key-code.svg" width="91"></a> <a href="https://soup-frontend-eta.vercel.app"><img alt="Try Soup site template" src="assets/db01/key-demo.svg" width="93"></a></td>
+<td align="center" valign="top" width="50%"><a href="https://darina-berentayeva.vercel.app/en/projects/unfurl"><picture><source media="(max-width: 555px)" srcset="assets/db01/small-unfurl.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/db01/project-unfurl-night.svg"><img alt="Unfurl. Turn a learning goal into a course with sources, lessons and practice exercises." src="assets/db01/project-unfurl.svg" width="100%"></picture></a><br><a href="https://github.com/DarinaX2005X/unfurl-hackathon-ai"><img alt="Unfurl code on GitHub" src="assets/db01/key-code.svg" width="91"></a></td>
+</tr>
 </table>
-</details>
 
 <p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/db01/title-toolbox-night.svg"><img alt="Tools I use" src="assets/db01/title-toolbox.svg" width="354"></picture>
@@ -78,14 +56,16 @@
   <a href="https://darina-berentayeva.vercel.app/en#skills"><img alt="AI, DATA &amp; TOOLS. LangGraph, PyTorch, Triton, Claude API, PostgreSQL, MongoDB, SQLite, Redis, Playwright, Docker, Git, Figma" src="assets/db01/deck-ai.svg" width="396"></a>
 </p>
 
-<details>
-<summary><strong>GitHub activity</strong></summary>
-<p align="center"><img alt="Total contributions, current streak and longest streak" src="https://raw.githubusercontent.com/DarinaX2005X/DarinaX2005X/output/streak.svg"></p>
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/db01/title-activity-night.svg"><img alt="GitHub Activity" src="assets/db01/title-activity.svg" width="354"></picture>
+</p>
+
+
+<p align="center"><img alt="Total contributions, current streak and longest streak" src="https://raw.githubusercontent.com/DarinaX2005X/DarinaX2005X/output/streak.svg" width="604"></p>
 <p><img alt="A snake following my contributions over the last year" src="https://raw.githubusercontent.com/DarinaX2005X/DarinaX2005X/output/snake.svg" width="100%"></p>
-</details>
 
 <p align="center">
-  I earned my Software Engineering degree at Astana IT University.<br>I reply fastest on Telegram.
+  I reply fastest on Telegram.
 </p>
 
 <p align="center">

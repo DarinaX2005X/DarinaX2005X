@@ -32,7 +32,7 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/snake.svg?color_snake=#edf5e8&color_dots=#2f5a4b,#3f7d58,#6aa65c,#a4d16a,#d4f49b
+            dist/snake.svg?color_snake=#ff7940&color_dots=#293867,#3655b6,#496af7,#799cff,#b6ddff
 
       - name: Put the snake on a dark plate
         run: |
@@ -41,7 +41,7 @@ jobs:
             const f = "dist/snake.svg";
             let svg = fs.readFileSync(f, "utf8");
             const [x, y, w, h] = svg.match(/viewBox="([^"]+)"/)[1].split(/\s+/).map(Number);
-            const plate = `<rect x="${x + .75}" y="${y + .75}" width="${w - 1.5}" height="${h - 1.5}" rx="14" fill="#11322a" stroke="#2b5446" stroke-width="1.5"/>`;
+            const plate = `<rect x="${x + .75}" y="${y + .75}" width="${w - 1.5}" height="${h - 1.5}" rx="14" fill="#141e3b" stroke="#3b4f88" stroke-width="1.5"/><path fill="none" stroke="#6888ff" stroke-width="1.5" d="M${x+16} ${y+3}h${w-32}" opacity=".32"/><rect x="${x+15}" y="${y+12}" width="29" height="3.5" rx="1" fill="#7296ff"/><rect x="${x+48}" y="${y+12}" width="9" height="3.5" rx="1" fill="#ff8540"/><path d="M${x+w-37} ${y+10}h5v2h3v-2h5v2h2v5h-2v2h-2v2h-2v2h-2v2h-2v-2h-2v-2h-2v-2h-2v-7h1Z" fill="#ff8540"/>`;
             svg = svg.replace(/<svg[^>]*>/, m => m + plate);
             fs.writeFileSync(f, svg);
           '
@@ -49,7 +49,7 @@ jobs:
       - name: Streak
         uses: DenverCoder1/github-readme-streak-stats@125aaaf200620410446ebfa51897fca3607e04fd # v1
         with:
-          options: user=${{ github.repository_owner }}&background=11322A&border=2B5446&stroke=2B5446&ring=D4F49B&fire=D4F49B&currStreakNum=EDF5E8&sideNums=EDF5E8&currStreakLabel=D4F49B&sideLabels=B5C9BD&dates=8FAB9D&border_radius=14
+          options: user=${{ github.repository_owner }}&background=141E3B&border=3B4F88&stroke=3B4F88&ring=6085FF&fire=FF763D&currStreakNum=FFFFFF&sideNums=F2F6FF&currStreakLabel=FFAC7C&sideLabels=DDE7FF&dates=B0C3F4&border_radius=16
           path: dist/streak.svg
 
       - name: Keep the drawings for the publish job
