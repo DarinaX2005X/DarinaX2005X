@@ -61,8 +61,8 @@
 </p>
 
 
-<p align="center"><img alt="Total contributions, current streak and longest streak" src="https://raw.githubusercontent.com/DarinaX2005X/DarinaX2005X/output/streak.svg?palette=db01" width="604"></p>
-<p><img alt="A snake following my contributions over the last year" src="https://raw.githubusercontent.com/DarinaX2005X/DarinaX2005X/output/snake.svg?palette=db01" width="100%"></p>
+<p align="center"><img alt="Total contributions, current streak and longest streak" src="https://raw.githubusercontent.com/DarinaX2005X/DarinaX2005X/refs/heads/output/streak.svg" width="604"></p>
+<p><img alt="A snake following my contributions over the last year" src="https://raw.githubusercontent.com/DarinaX2005X/DarinaX2005X/refs/heads/output/snake.svg" width="100%"></p>
 
 <p align="center">
   I reply fastest on Telegram.
