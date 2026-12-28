@@ -3,7 +3,11 @@
 </p>
 
 <p align="center">
-  I graduated from Astana IT University in Software Engineering and work as a backend developer. I can take a product from an idea to a working release, I approach my tasks responsibly and work well in a team. I regularly take part in hackathons, and here are my two recent wins.
+  I graduated from Astana IT University in Software Engineering and work as a backend developer. I can take a product from an idea to a working release, I approach my tasks responsibly and work well in a team. I regularly take part in hackathons, and here are my three recent wins.
+</p>
+
+<p align="center">
+  <a href="https://darina-berentayeva.vercel.app/en/projects/frontage"><picture><source media="(max-width: 600px)" srcset="assets/db01/win-shipmas-narrow.svg"><img src="assets/db01/win-shipmas.svg" alt="Merry Shipmas by NERDCONF. Frontage won first place in the Fetch.ai track and a $1,000 prize." width="796"></picture></a>
 </p>
 
 <p align="center">
