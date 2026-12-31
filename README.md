@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://darina-berentayeva.vercel.app/en"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/db01/darina-narrow-night.svg"><source media="(max-width: 600px)" srcset="assets/db01/darina-narrow-day.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/db01/darina-night.svg"><img alt="Darina Berentayeva. Full-stack developer and AI engineer in Astana, Kazakhstan." src="assets/db01/darina-day.svg" width="100%"></picture></a>
+  <a href="https://darina-berentayeva.vercel.app/en"><picture><source media="(max-width: 600px)" srcset="assets/db01/darina-narrow.svg"><img alt="Darina Berentayeva. Full-stack developer and AI engineer in Astana, Kazakhstan." src="assets/db01/darina.svg" width="100%"></picture></a>
 </p>
 
 <p align="center">
@@ -30,7 +30,7 @@
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/db01/heading-projects-night.svg"><img alt="Projects" src="assets/db01/heading-projects.svg" width="400"></picture></p>
 
 <p align="center">
-  <a href="https://darina-berentayeva.vercel.app/en"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/db01/showcase-narrow-night.svg"><source media="(max-width: 600px)" srcset="assets/db01/showcase-narrow-day.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/db01/showcase-night.svg"><img alt="All my projects are on my site, darina-berentayeva.vercel.app" src="assets/db01/showcase-day.svg" width="100%"></picture></a>
+  <a href="https://darina-berentayeva.vercel.app/en"><picture><source media="(max-width: 600px)" srcset="assets/db01/showcase-narrow.svg"><img alt="All my projects are on my site, darina-berentayeva.vercel.app" src="assets/db01/showcase.svg" width="100%"></picture></a>
 </p>
 
 <p align="center">

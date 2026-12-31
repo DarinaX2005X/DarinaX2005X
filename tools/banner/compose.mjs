@@ -1,6 +1,6 @@
 // compose(): the four banners from the sprites. Movement is CSS of transform and opacity, everything jumps on one clock, five times a second in the calm and ten when something happens, so the browser has little to do.
 import { readFileSync, writeFileSync } from 'node:fs'; import path from 'node:path';
-import * as G from './shapes.mjs'; import { words } from './words.mjs'; import { play } from './play.mjs';
+import * as G from './shapes.mjs'; import { words } from './words.mjs'; import { play } from './play.mjs'; import { both } from './both.mjs';
 const r2 = v => +v.toFixed(2), r1 = v => +v.toFixed(1), json = f => JSON.parse(readFileSync(path.join(G.WORK, f), 'utf8'));
 const INK = { day: { first: '#2546df', ink: '#132144', rope: ['#cf4517', '#ff9a58', '#a8380f'] }, night: { first: '#c4d2ff', ink: '#faf5ff', rope: ['#a8421c', '#e88f58', '#7c2c10'] } };
 
@@ -86,9 +86,9 @@ function banner(mode, layout) {
 const LAYOUTS = [
   { name: '', tail: '', width: 880, height: 356, shape: G.WIDE, round: 18, veil: true, words: C => words(C, 44, [37, 3.5], [164, .905], [204, .955], [237, .955]),
     boat: { from: -60, to: 900, at: 130 }, gulls: [[318, 254]], since: 300, people: [[1, 4, [[62, 0], [205, 1], [372, 2]]], [-1, 6, [[140, 2], [330, 3], [448, 0]]]], sparks: [[[316, 105], [690, 21]], [[438, 19], [22, 104]], [[523, 45], [713, 86]]] },
-  { name: 'narrow-', tail: '-x', width: 400, height: 504, shape: G.NARROW, round: 20, words: C => words(C, 30, [20, 4.83], [160, .909], [196, .998], [226, 1]),
+  { name: '-narrow', tail: '-x', width: 400, height: 504, shape: G.NARROW, round: 20, words: C => words(C, 30, [20, 4.83], [160, .909], [196, .998], [226, 1]),
     boat: { from: -60, to: 440, at: 92 }, gulls: [[92, 412]], since: 120, people: [[1, 4, [[96, 0], [24, 3]]], [-1, 6, [[150, 2]]]], sparks: [[[118, 262], [372, 306]], [[264, 270], [14, 296]]] },
 ];
 export function compose() {
-  for (const mode of ['day', 'night']) for (const l of LAYOUTS) { const s = banner(mode, l), f = `darina-${l.name}${mode}.svg`; writeFileSync(new URL('../../assets/db01/' + f, import.meta.url), s); console.log(f, Math.round(s.length / 1024), 'KB'); }
+  for (const l of LAYOUTS) { const s = both(banner('day', l), banner('night', l)), f = `darina${l.name}.svg`; writeFileSync(new URL('../../assets/db01/' + f, import.meta.url), s); console.log(f, Math.round(s.length / 1024), 'KB'); }
 }
