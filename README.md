@@ -1,9 +1,9 @@
 <p align="center">
-  <a href="https://darina-berentayeva.vercel.app/en"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/db01/darina-night.svg"><img alt="Darina Berentayeva. Full-stack developer and AI engineer in Astana, Kazakhstan." src="assets/db01/darina-day.svg" width="100%"></picture></a>
+  <a href="https://darina-berentayeva.vercel.app/en"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/db01/darina-narrow-night.svg"><source media="(max-width: 600px)" srcset="assets/db01/darina-narrow-day.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/db01/darina-night.svg"><img alt="Darina Berentayeva. Full-stack developer and AI engineer in Astana, Kazakhstan." src="assets/db01/darina-day.svg" width="100%"></picture></a>
 </p>
 
 <p align="center">
-  I graduated from Astana IT University in Software Engineering and work as a backend developer. I can take a product from an idea to a working release, I approach my tasks responsibly and work well in a team. I regularly take part in hackathons, and here are my three recent wins.
+  I graduated from Astana IT University in Software Engineering and work as a backend developer. I can take a product from an idea to a working release, I approach my tasks responsibly and work well in a team. I regularly take part in hackathons, and here are my wins.
 </p>
 
 <p align="center">
@@ -11,8 +11,13 @@
 </p>
 
 <p align="center">
-  <a href="https://darina-berentayeva.vercel.app/en/projects/soup-kernel-challenge"><img alt="Decentrathon 6.0. Winner of AI Engineering by Soup." src="assets/db01/win-decentrathon.svg" width="396"></a>
+  <a href="https://darina-berentayeva.vercel.app/en/projects/soup-kernel-challenge"><img alt="Decentrathon 6.0. First place in the AI Engineering by Soup track." src="assets/db01/win-decentrathon.svg" width="396"></a>
   <a href="https://darina-berentayeva.vercel.app/en/projects/claude-code-build-day"><img alt="Claude Code Build Day Astana. First place in the Delight track." src="assets/db01/win-build-day.svg" width="396"></a>
+</p>
+
+<p align="center">
+  <a href="https://darina-berentayeva.vercel.app/en/projects/zcash-build-weekend#paid-once"><img alt="Zcash Build Weekend. 1st place in the Unstoppable Open-Source Challenge." src="assets/db01/win-zcash-unstoppable.svg" width="396"></a>
+  <a href="https://darina-berentayeva.vercel.app/en/projects/zcash-build-weekend#night-parade"><img alt="Zcash Build Weekend. 3rd place in the Games &amp; Entertainment track." src="assets/db01/win-zcash-games.svg" width="396"></a>
 </p>
 
 <p align="center">

@@ -1,0 +1,7 @@
+// The words of the banner as outlines, nothing depends on a font of the visitor: her pixel letters from the portfolio, the rest is Geologica from ../outlines.svg
+import { readFileSync } from 'node:fs'; import path from 'node:path'; import { pathToFileURL } from 'node:url'; import { SITE } from './shapes.mjs';
+const { lettering } = await import(pathToFileURL(path.join(SITE, 'tools/lettering.mjs'))), source = readFileSync(new URL('../outlines.svg', import.meta.url), 'utf8'), outline = start => source.match(new RegExp(` d="(M${start.replace('.', '\\.')}[^"]+)"`))[1];
+const first = lettering(true).match(/<g id="darina-title"[^>]*>(.*?)<\/g>/)[1], surname = outline('58.4 204'), role = outline('57.8 246'), place = outline('81.1 62.5'), pin = source.match(/<g transform="translate\(56 46\)">(.*?)<\/g>/)[1];
+/** left edge, then for every line its base (for the first name its top) and its size */
+export const words = (C, x, a, b, c, d) => `<g fill="${C.first}" fill-rule="evenodd" transform="translate(${x} ${a[0]}) scale(${a[1]}) translate(1.85) skewX(-6.5)">${first}</g><g fill="${C.ink}"><path transform="translate(${x} ${b[0]}) scale(${b[1]}) translate(-58.4 -204)" d="${surname}"/><path transform="translate(${x} ${c[0]}) scale(${c[1]}) translate(-57.8 -246)" d="${role}"/>`
+  + `<g transform="translate(${x} ${d[0]}) scale(${d[1]}) translate(-58.5 -62.5)"><g transform="translate(56 46)">${pin.replaceAll('#132144', C.ink)}</g><path d="${place}"/></g></g>`;
